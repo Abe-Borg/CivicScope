@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Collected data and settings stay on the machine that made them
+data/
+*.db
+*.db-wal
+*.db-shm
+.env

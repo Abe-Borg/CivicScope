@@ -1,0 +1,135 @@
+{
+  "id": "los_angeles",
+  "name": "City of Los Angeles",
+  "center": [34.05, -118.35],
+  "zoom": 10,
+  "sources": [
+    {"id": "ladbs-permits", "name": "Building permits issued", "publisher": "Los Angeles Department of Building and Safety", "role": "regulator",
+     "homepage": "https://data.lacity.org/d/pi9x-tg5x", "license": "CC BY 4.0", "access_basis": "Open data, published for reuse"},
+    {"id": "ladbs-applications", "name": "Building permits submitted", "publisher": "Los Angeles Department of Building and Safety", "role": "regulator",
+     "homepage": "https://data.lacity.org/d/gwh9-jnip", "license": "CC BY 4.0", "access_basis": "Open data, published for reuse"},
+    {"id": "ladbs-inspections", "name": "Building inspections", "publisher": "Los Angeles Department of Building and Safety", "role": "regulator",
+     "homepage": "https://data.lacity.org/d/9w5z-rg2h", "license": "CC0 1.0", "access_basis": "Open data, public domain"},
+    {"id": "ladbs-cofo", "name": "Certificates of occupancy", "publisher": "Los Angeles Department of Building and Safety", "role": "regulator",
+     "homepage": "https://data.lacity.org/d/3f9m-afei", "license": "CC0 1.0", "access_basis": "Open data, public domain"},
+    {"id": "colburn", "name": "Colburn School press room", "publisher": "Colburn School", "role": "owner",
+     "homepage": "https://colburnschool.edu/press/campus-expansion/", "access_basis": "Public page, allowed by robots.txt. Short quotations only"},
+    {"id": "la-tourism", "name": "City Tourism Department news", "publisher": "City of Los Angeles", "role": "owner",
+     "homepage": "https://tourism.lacity.gov/", "access_basis": "Public page, allowed by robots.txt. Short quotations only"},
+    {"id": "la-water", "name": "LADWP and LASAN project pages", "publisher": "Los Angeles Department of Water and Power", "role": "owner",
+     "homepage": "https://www.ladwp.com/", "access_basis": "Public page, allowed by robots.txt. Short quotations only"},
+    {"id": "beverly-press", "name": "Beverly Press", "publisher": "Beverly Press and Park Labrea News", "role": "press",
+     "homepage": "https://beverlypress.com/", "access_basis": "Public page, allowed by robots.txt. Short quotations only"}
+  ],
+  "permits": {
+    "public_uses": ["School Building", "Gymnasium", "Charter School - elementary", "Charter School - middle", "Charter School - high school",
+      "Private School", "Educational Institution", "Recreation Building", "Auditorium (3000 seats max)", "Concert Hall (3000 seats max)",
+      "Hospital", "Medical Clinic", "Museum", "Library", "Fire Station", "Police Station", "Sewage Disposal or Treatment Plant"],
+    "public_minimum": 4000000,
+    "large_public_uses": ["Airport Building", "Community Center operated by governmental agency"],
+    "large_public_minimum": 50000000,
+    "any_use_minimum": 100000000,
+    "always_track": ["19010-10000-00179"]
+  },
+  "projects": {
+    "22010-10000-04065": {"title": "Colburn Center", "facility": "Colburn School", "project_type": "culture", "owner": "Colburn School",
+      "aliases": ["Colburn School campus expansion", "Colburn School concert hall", "Terri and Jerry Kohl Hall"],
+      "facility_source_url": "https://colburnschool.edu/press/campus-expansion/"},
+    "24010-10000-03878": {"title": "Convention Center expansion (Pico Hall)", "facility": "Los Angeles Convention Center", "project_type": "civic", "owner": "City of Los Angeles",
+      "aliases": ["LACC Expansion and Modernization Project", "Los Angeles Convention Center expansion"],
+      "facility_source_url": "https://tourism.lacity.gov/articles/city-la-and-partners-break-ground-la-convention-center-expansion-project"},
+    "25010-20000-00615": {"title": "Advanced Water Purification Facility", "facility": "Donald C. Tillman Water Reclamation Plant", "project_type": "utility",
+      "owner": "LA Sanitation and Environment, with LADWP", "aliases": ["Tillman AWPF", "Los Angeles Groundwater Replenishment Project"],
+      "facility_source_url": "https://www.ladwpnews.com/lasan-issues-notice-to-proceed-ntp-for-donald-c-tillman-advanced-water-purification-facility-awpf"},
+    "22010-10000-04634": {"title": "Hollywood Recreation Center gymnasium", "facility": "Hollywood Recreation Center", "project_type": "culture",
+      "owner": "Los Angeles Department of Recreation and Parks",
+      "facility_source_url": "https://beverlypress.com/2026/03/new-rec-center-rises-in-hollywood/"},
+    "22010-10000-06021": {"title": "River Park gymnasium", "facility": "Harvard-Westlake River Park", "project_type": "school",
+      "aliases": ["Harvard-Westlake River Park Project"],
+      "facility_source_url": "https://planning.lacity.gov/development-services/eir/harvard-westlake-river-park-project-1"},
+    "19010-10000-00180": {"title": "Performing arts center (Building B)", "project_type": "culture"},
+    "19010-10000-00179": {"title": "Parish hall (Building A)", "project_type": "culture"},
+    "16010-10000-04964": {"title": "Wellness pavilion with basketball court"},
+    "25014-10000-03198": {"title": "LAX Terminal 5 rebuild and addition"},
+    "21014-10000-03646": {"title": "LAX Terminal 4 addition and renovation"},
+    "18016-10000-19520": {"title": "LAX Terminal 3 addition (Phase 3B)"},
+    "19010-10000-01608": {"title": "LAX consolidated rental car facility", "aliases": ["ConRAC"], "project_type": "transport"},
+    "18010-10000-04881": {"title": "LAX people mover station, Center"},
+    "18010-10000-04778": {"title": "LAX people mover station, East"},
+    "18010-10000-05555": {"title": "LAX people mover station, East Intermodal Facility", "aliases": ["ITF-East"]},
+    "19010-10000-01979": {"title": "Ground support equipment facility and hangar"}
+  },
+  "pages": [
+    {"key": "colburn-groundbreaking-page", "source_id": "colburn", "permit": "22010-10000-04065", "doc_type": "Project page", "live": true,
+     "title": "Colburn Center press room", "url": "https://colburnschool.edu/press/campus-expansion/",
+     "claims": [
+       {"milestone": "groundbreaking", "modality": "actual", "date": "2024-04-05", "quote": "Groundbreaking Ceremony: April 5, 2024"},
+       {"milestone": "topped_out", "modality": "actual", "date": "2025-07-25", "qualifier": "steel", "quote": "Steel Topping Out: July 25, 2025"},
+       {"milestone": "construction_started", "modality": "actual", "date_kind": "by", "date": "2026-12-22", "quote": "Construction is underway on Colburn\u2019s transformational 100,000-square-foot expansion"},
+       {"milestone": "opened", "modality": "planned", "date": "2027-09-25", "stated_on": "2026-10-06", "quote": "to Open September 25, 2027"}
+     ]},
+    {"key": "colburn-steel", "source_id": "colburn", "permit": "22010-10000-04065", "doc_type": "Press release", "published": "2025-07-26",
+     "title": "Topping-out of the Colburn Center",
+     "url": "https://colburnschool.edu/press/colburn-school-and-mccarthy-building-companies-celebrate-topping-out-milestone-of-frank-gehry-designed-campus-expansion/",
+     "participants": [["General contractor", "McCarthy Building Companies"], ["Architect", "Frank Gehry"]],
+     "claims": [
+       {"milestone": "topped_out", "modality": "actual", "date": "2025-07-25", "qualifier": "steel",
+        "quote": "A celebration was held at the construction site on Friday, July 25 at 11:30am, marking the completion of the building\u2019s structural framework."},
+       {"milestone": "groundbreaking", "modality": "actual", "date": "April 2024", "quote": "The Colburn School broke ground on its transformational campus expansion in April 2024"}
+     ]},
+    {"key": "colburn-concrete", "source_id": "colburn", "permit": "22010-10000-04065", "doc_type": "Press release", "published": "2025-09-30",
+     "title": "Concrete topping-out of the Colburn Center",
+     "url": "https://colburnschool.edu/press/colburn-school-and-mccarthy-building-cos-inc-reach-concrete-topping-out-milestone-of-frank-gehry-designed-campus-expansion-marking-halfway-point-of-construction/",
+     "claims": [
+       {"milestone": "topped_out", "modality": "actual", "date": "2025-09-30", "date_kind": "by", "qualifier": "concrete",
+        "quote": "has reached another significant milestone in its Frank-Gehry designed campus expansion with the recent concrete topping-out, marking the halfway point of construction"},
+       {"milestone": "completed", "modality": "planned", "date": "fall 2027", "quote": "scheduled for completion in fall 2027"},
+       {"milestone": "opened", "modality": "planned", "date": "fall 2027", "quote": "The project is on track to open fall 2027"}
+     ]},
+    {"key": "lacc-groundbreaking", "source_id": "la-tourism", "permit": "24010-10000-03878", "doc_type": "Press release", "published": "2025-10-01",
+     "title": "City of LA and partners break ground on LA Convention Center expansion",
+     "url": "https://tourism.lacity.gov/articles/city-la-and-partners-break-ground-la-convention-center-expansion-project",
+     "participants": [["Development partner", "Plenary Americas"], ["General contractor", "PCL Construction and Webcor Construction (joint venture)"], ["Architect", "Populous"]],
+     "claims": [
+       {"milestone": "construction_started", "modality": "actual", "date": "2025-10-01",
+        "quote": "Construction officially began today on the LA Convention Center (LACC) Expansion and Modernization Project."},
+       {"milestone": "approved", "modality": "actual", "date": "September 2025", "detail": "City Council and Mayor",
+        "quote": "The City Council and Mayor approved this project less than two weeks ago"},
+       {"milestone": "completed", "modality": "planned", "date": "spring 2029", "detail": "Most of the work by spring 2028",
+        "quote": "A majority of the construction will be finished by Spring 2028 and the final project will be complete by Spring 2029."}
+     ]},
+    {"key": "tillman-ntp", "source_id": "la-water", "permit": "25010-20000-00615", "doc_type": "Press release", "published": "2023-02-27",
+     "title": "LASAN issues notice to proceed for the Tillman purification facility",
+     "url": "https://www.ladwpnews.com/lasan-issues-notice-to-proceed-ntp-for-donald-c-tillman-advanced-water-purification-facility-awpf",
+     "claims": [
+       {"milestone": "contract_awarded", "modality": "actual", "date": "December 2022", "detail": "Design-build contract, Board of Public Works",
+        "quote": "The Board of Public Works has approved the design-build contract for the Advanced Water Purification Facility (AWPF) at Donald C. Tillman Water Reclamation Plant (DCTWRP) in December 2022."},
+       {"milestone": "opened", "modality": "planned", "date": "spring 2027", "detail": "Producing purified water",
+        "quote": "By spring 2027 the DCT AWPF will be able to produce highly purified water"}
+     ]},
+    {"key": "tillman-intake-2025", "source_id": "la-water", "permit": "25010-20000-00615", "doc_type": "Newsletter", "published": "2025-03-01",
+     "title": "Intake magazine, March 2025", "url": "https://intake.ladwp.com/intake-magazine-march-2025/in-focus",
+     "claims": [
+       {"milestone": "groundbreaking", "modality": "actual", "date": "December 2024",
+        "quote": "A major component of LAGWR is the Advanced Water Purification Facility that broke ground in December 2024."},
+       {"milestone": "completed", "modality": "planned", "date": "winter 2027", "quote": "Completion of construction on the LAGWR is scheduled for winter of 2027."}
+     ]},
+    {"key": "tillman-project-page", "source_id": "la-water", "permit": "25010-20000-00615", "doc_type": "Project page", "live": true,
+     "title": "Groundwater Replenishment Project overview",
+     "url": "https://ladwp.com/who-we-are/water-system/recycled-water/groundwater-replenishment",
+     "claims": [
+       {"milestone": "completed", "modality": "planned", "date": "winter 2027", "quote": "Winter 2027: Construction ends"},
+       {"milestone": "opened", "modality": "planned", "date": "December 2027", "detail": "Online and operational", "quote": "December 2027: LAGWR online and operational"}
+     ]},
+    {"key": "hollywood-rec", "source_id": "beverly-press", "permit": "22010-10000-04634", "doc_type": "News article", "published": "2026-03-25",
+     "title": "New rec center rises in Hollywood", "url": "https://beverlypress.com/2026/03/new-rec-center-rises-in-hollywood/",
+     "participants": [["General contractor", "Royal Construction Corporation"]],
+     "claims": [
+       {"milestone": "contract_awarded", "modality": "actual", "date": "June 2025", "detail": "Royal Construction Corporation",
+        "quote": "The city contracted with Royal Construction Corporation last June"},
+       {"milestone": "construction_started", "modality": "actual", "date": "2026-03-25", "date_kind": "by",
+        "quote": "A new gymnasium and recreation center is under construction in Hollywood"},
+       {"milestone": "completed", "modality": "planned", "date": "May 2027", "quote": "Plans call for the project to be complete in May 2027."}
+     ]}
+  ]
+}

@@ -1,0 +1,6 @@
+-r requirements.txt
+pytest>=8
+
+# Optional, for the browser tests in tests/test_ui.py (they skip themselves without it):
+#   pip install playwright
+#   playwright install chromium

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CivicScope</title>
+<meta name="description" content="Follow public construction projects, with the evidence behind every milestone.">
+<link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/static/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/static/vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="#/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21V9l9-6 9 6v12"/><path d="M3 15h18M12 3v18"/></svg>CivicScope</a>
+  <span class="region" id="region"></span>
+  <nav aria-label="Main">
+    <a href="#/" data-nav="explore">Map</a>
+    <a href="#/following" data-nav="following">Following<span class="badge" id="unread" hidden></span></a>
+    <a href="#/sources" data-nav="sources">Sources</a>
+    <a href="#/review" data-nav="review" id="review-link" hidden>Review<span class="badge" id="reviews" hidden></span></a>
+  </nav>
+  <button type="button" class="quiet" id="refresh" hidden>Refresh</button>
+</header>
+<p class="demo-note" id="demo-note" hidden></p>
+<main id="main" tabindex="-1">
+  <section class="explore" id="explore" aria-label="Explore projects">
+    <div class="panel">
+      <form class="search" id="search" role="search">
+        <label for="q" class="sr">Search projects</label>
+        <input id="q" type="search" placeholder="Project, school, address or ZIP code" autocomplete="off">
+        <div class="filters">
+          <label class="sr" for="type">Project type</label>
+          <select id="type"><option value="">All types</option></select>
+          <label class="sr" for="group">Status</label>
+          <select id="group">
+            <option value="">Any status</option>
+            <option value="planning">Planning</option>
+            <option value="permitted">Permitted</option>
+            <option value="construction">Under construction</option>
+            <option value="finished">Finished</option>
+            <option value="halted">Halted</option>
+            <option value="unverified">No verified status</option>
+          </select>
+        </div>
+        <label class="check"><input type="checkbox" id="in-view"> Only projects in the map area</label>
+      </form>
+      <div class="results-head"><p id="count" role="status"></p><button type="button" class="link" id="follow-view">Follow this search</button></div>
+      <ul class="results" id="results"></ul>
+      <button type="button" class="quiet add" id="add-project" hidden>Add a project</button>
+    </div>
+    <div class="map-wrap"><div id="map"></div><ul class="map-key" id="map-key" aria-label="Map key"></ul></div>
+  </section>
+  <section class="page" id="page" hidden></section>
+</main>
+<dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+<div class="toast" id="toast" role="status" hidden></div>
+<noscript><p class="noscript">CivicScope needs JavaScript to draw the map and timelines.</p></noscript>
+<script src="/static/vendor/leaflet/leaflet.js"></script>
+<script type="module" src="/static/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1248 @@
+{
+ "id": "demo",
+ "name": "Alta Serena (fictional)",
+ "center": [
+  35.204,
+  -119.843
+ ],
+ "zoom": 13,
+ "sources": [
+  {
+   "id": "district-program",
+   "name": "Capital program list",
+   "publisher": "Alta Serena Unified School District",
+   "role": "owner",
+   "access_basis": "Synthetic data"
+  },
+  {
+   "id": "state-records",
+   "name": "State construction records",
+   "publisher": "State building authority",
+   "role": "regulator",
+   "access_basis": "Synthetic data"
+  },
+  {
+   "id": "city-permits",
+   "name": "City building permits",
+   "publisher": "City of Alta Serena",
+   "role": "regulator",
+   "access_basis": "Synthetic data"
+  },
+  {
+   "id": "district-board",
+   "name": "Board minutes and presentations",
+   "publisher": "Alta Serena Unified School District",
+   "role": "owner",
+   "access_basis": "Synthetic data"
+  },
+  {
+   "id": "district-news",
+   "name": "District news",
+   "publisher": "Alta Serena Unified School District",
+   "role": "owner",
+   "access_basis": "Synthetic data"
+  },
+  {
+   "id": "hospital-news",
+   "name": "Hospital news",
+   "publisher": "Alta Serena Health District",
+   "role": "owner",
+   "access_basis": "Synthetic data"
+  },
+  {
+   "id": "ledger",
+   "name": "Alta Serena Ledger",
+   "publisher": "Alta Serena Ledger",
+   "role": "press",
+   "access_basis": "Synthetic data"
+  }
+ ],
+ "steps": [
+  {
+   "date": "2026-03-02",
+   "label": "First load",
+   "sources": {
+    "district-program": {
+     "documents": [
+      {
+       "key": "project-2231",
+       "title": "Capital program entry 2231",
+       "doc_type": "Capital program record",
+       "record": {
+        "project_no": "2231",
+        "school": "Alta Serena High School",
+        "name": "Gymnasium and Performing Arts Center",
+        "budget": 48600000
+       },
+       "claims": [],
+       "url": "https://example.org/alta-serena/project-2231",
+       "identifiers": [
+        [
+         "district-project",
+         "2231"
+        ]
+       ],
+       "project": {
+        "facility": "Alta Serena High School",
+        "address": "2400 Mesa Verde Road",
+        "area": "Alta Serena",
+        "zip": "93453",
+        "lat": 35.198,
+        "lon": -119.862,
+        "project_type": "school",
+        "owner": "Alta Serena Unified School District",
+        "title": "Gymnasium and Performing Arts Center",
+        "scope": "New two-story gymnasium, 420-seat theater and music classrooms.",
+        "valuation": 48600000,
+        "aliases": [
+         "ASHS Gym and PAC"
+        ],
+        "identifiers": [
+         [
+          "district-project",
+          "2231"
+         ]
+        ]
+       }
+      },
+      {
+       "key": "project-2304",
+       "title": "Capital program entry 2304",
+       "doc_type": "Capital program record",
+       "record": {
+        "project_no": "2304",
+        "school": "Alta Serena High School",
+        "name": "Gymnasium HVAC Modernization",
+        "budget": 3100000
+       },
+       "claims": [],
+       "url": "https://example.org/alta-serena/project-2304",
+       "identifiers": [
+        [
+         "district-project",
+         "2304"
+        ]
+       ],
+       "project": {
+        "facility": "Alta Serena High School",
+        "address": "2400 Mesa Verde Road",
+        "area": "Alta Serena",
+        "zip": "93453",
+        "lat": 35.198,
+        "lon": -119.862,
+        "project_type": "school",
+        "owner": "Alta Serena Unified School District",
+        "title": "Gymnasium HVAC Modernization",
+        "scope": "Replace air handlers and controls in the existing 1974 gymnasium.",
+        "valuation": 3100000,
+        "aliases": [
+         "Old Gym HVAC"
+        ],
+        "identifiers": [
+         [
+          "district-project",
+          "2304"
+         ]
+        ]
+       }
+      },
+      {
+       "key": "project-2317",
+       "title": "Capital program entry 2317",
+       "doc_type": "Capital program record",
+       "record": {
+        "project_no": "2317",
+        "school": "Alta Serena Middle School",
+        "name": "Gymnasium",
+        "budget": 14200000
+       },
+       "claims": [],
+       "url": "https://example.org/alta-serena/project-2317",
+       "identifiers": [
+        [
+         "district-project",
+         "2317"
+        ]
+       ],
+       "project": {
+        "facility": "Alta Serena Middle School",
+        "address": "815 Olive Street",
+        "area": "Alta Serena",
+        "zip": "93453",
+        "lat": 35.2125,
+        "lon": -119.839,
+        "project_type": "school",
+        "owner": "Alta Serena Unified School District",
+        "title": "Gymnasium",
+        "scope": "New single-story gymnasium with locker rooms.",
+        "valuation": 14200000,
+        "aliases": [],
+        "identifiers": [
+         [
+          "district-project",
+          "2317"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    "state-records": {
+     "documents": [
+      {
+       "key": "state-2231",
+       "title": "State record, project 2231",
+       "doc_type": "State construction record",
+       "record": {
+        "project_no": "2231",
+        "plans_approved": "2024-09-20",
+        "first_structural_inspection": "2025-02-10",
+        "foundation_accepted": "2025-04-22"
+       },
+       "claims": [
+        {
+         "milestone": "plans_approved",
+         "modality": "actual",
+         "date": "2024-09-20",
+         "quote": "\"plans_approved\": \"2024-09-20\""
+        },
+        {
+         "milestone": "construction_started",
+         "modality": "actual",
+         "date": "2025-02-10",
+         "quote": "\"first_structural_inspection\": \"2025-02-10\"",
+         "date_kind": "by",
+         "detail": "First structural inspection"
+        },
+        {
+         "milestone": "foundation_inspected",
+         "modality": "actual",
+         "date": "2025-04-22",
+         "quote": "\"foundation_accepted\": \"2025-04-22\""
+        }
+       ],
+       "url": "https://example.org/alta-serena/state-2231",
+       "identifiers": [
+        [
+         "district-project",
+         "2231"
+        ]
+       ]
+      },
+      {
+       "key": "state-2317",
+       "title": "State record, project 2317",
+       "doc_type": "State construction record",
+       "record": {
+        "project_no": "2317",
+        "plans_approved": "2025-11-14"
+       },
+       "claims": [
+        {
+         "milestone": "plans_approved",
+         "modality": "actual",
+         "date": "2025-11-14",
+         "quote": "\"plans_approved\": \"2025-11-14\""
+        }
+       ],
+       "url": "https://example.org/alta-serena/state-2317",
+       "identifiers": [
+        [
+         "district-project",
+         "2317"
+        ]
+       ]
+      },
+      {
+       "key": "state-h-2023-041",
+       "title": "State record, permit H-2023-041",
+       "doc_type": "State construction record",
+       "record": {
+        "permit": "H-2023-041",
+        "address": "1100 Hospital Way",
+        "issued": "2023-05-08",
+        "first_structural_inspection": "2023-08-15",
+        "final_inspection": null
+       },
+       "claims": [
+        {
+         "milestone": "permit_issued",
+         "modality": "actual",
+         "date": "2023-05-08",
+         "quote": "\"issued\": \"2023-05-08\"",
+         "qualifier": "H-2023-041"
+        },
+        {
+         "milestone": "construction_started",
+         "modality": "actual",
+         "date": "2023-08-15",
+         "quote": "\"first_structural_inspection\": \"2023-08-15\"",
+         "date_kind": "by",
+         "qualifier": "H-2023-041"
+        }
+       ],
+       "url": "https://example.org/alta-serena/state-h-2023-041",
+       "identifiers": [
+        [
+         "state-permit",
+         "H-2023-041"
+        ]
+       ],
+       "participants": [
+        [
+         "General contractor",
+         "Tamarack Health Builders"
+        ]
+       ],
+       "project": {
+        "title": "Patient Tower",
+        "facility": "Alta Serena Community Hospital",
+        "address": "1100 Hospital Way",
+        "area": "Alta Serena",
+        "zip": "93453",
+        "lat": 35.204,
+        "lon": -119.823,
+        "project_type": "health",
+        "owner": "Alta Serena Health District",
+        "scope": "New five-story patient tower with 96 beds and an emergency department.",
+        "valuation": 212000000,
+        "identifiers": [
+         [
+          "state-permit",
+          "H-2023-041"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    "city-permits": {
+     "documents": [
+      {
+       "key": "permit-b-2025-0310",
+       "title": "Building permit B-2025-0310",
+       "doc_type": "Building permit",
+       "record": {
+        "permit": "B-2025-0310",
+        "address": "50 Plaza Way",
+        "issued": "2025-05-19",
+        "status": "Suspended",
+        "status_date": "2025-12-01"
+       },
+       "claims": [
+        {
+         "milestone": "permit_issued",
+         "modality": "actual",
+         "date": "2025-05-19",
+         "quote": "\"issued\": \"2025-05-19\"",
+         "qualifier": "B-2025-0310"
+        },
+        {
+         "milestone": "on_hold",
+         "modality": "actual",
+         "date": "2025-12-01",
+         "quote": "\"status_date\": \"2025-12-01\"",
+         "detail": "Permit suspended"
+        }
+       ],
+       "url": "https://example.org/alta-serena/permit-b-2025-0310",
+       "identifiers": [
+        [
+         "city-permit",
+         "B-2025-0310"
+        ]
+       ],
+       "project": {
+        "title": "Main Library Replacement",
+        "facility": "Alta Serena Main Library",
+        "address": "50 Plaza Way",
+        "area": "Alta Serena",
+        "zip": "93453",
+        "lat": 35.201,
+        "lon": -119.845,
+        "project_type": "civic",
+        "owner": "City of Alta Serena",
+        "scope": "Replace the 1961 library with a two-story building.",
+        "valuation": 31000000,
+        "identifiers": [
+         [
+          "city-permit",
+          "B-2025-0310"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    "district-board": {
+     "documents": [
+      {
+       "key": "board-2024-06-11",
+       "title": "Board minutes, June 11, 2024",
+       "doc_type": "Board minutes",
+       "published": "2024-06-11",
+       "text": "Item 9.1: Alta Serena High School Gymnasium and Performing Arts Center (Project No. 2231)\nThe Board approved the project on June 11, 2024. Construction is expected to be completed in August 2026.",
+       "url": "https://example.org/alta-serena/board-2024-06-11"
+      },
+      {
+       "key": "board-2024-11-19",
+       "title": "Board minutes, November 19, 2024",
+       "doc_type": "Board minutes",
+       "published": "2024-11-19",
+       "text": "Item 7.3: Alta Serena High School Gymnasium and Performing Arts Center (Project No. 2231)\nOn November 19, 2024 the Board awarded the construction contract no. C-2024-118 to Hallmark Ridge Builders for $48.6 million.\nItem 7.4: Alta Serena High School Gymnasium HVAC Modernization (Project No. 2304)\nThe Board approved the project on November 19, 2024. If grant funds are received, construction would begin in June 2025.",
+       "url": "https://example.org/alta-serena/board-2024-11-19"
+      },
+      {
+       "key": "board-2025-12-09",
+       "title": "Board minutes, December 9, 2025",
+       "doc_type": "Board minutes",
+       "published": "2025-12-09",
+       "text": "Item 6.2: Alta Serena Middle School Gymnasium (Project No. 2317)\nThe Board approved the project on December 9, 2025. Construction is scheduled to begin in February 2026.",
+       "url": "https://example.org/alta-serena/board-2025-12-09"
+      }
+     ]
+    },
+    "district-news": {
+     "documents": [
+      {
+       "key": "news-2025-10-03",
+       "title": "Steel tops out at the new gym and performing arts center",
+       "doc_type": "District news",
+       "published": "2025-10-03",
+       "text": "Project: Alta Serena High School Gymnasium and Performing Arts Center\nThe steel frame was topped out on October 3, 2025, in front of students and staff. No occupancy date has been set.",
+       "url": "https://example.org/alta-serena/news-2025-10-03",
+       "photo_url": "/static/demo/steel-frame.svg"
+      }
+     ]
+    },
+    "hospital-news": {
+     "documents": [
+      {
+       "key": "hospital-2026-01",
+       "title": "Tower update, January 2026",
+       "doc_type": "Owner newsletter",
+       "published": "2026-01-20",
+       "text": "Project: Alta Serena Community Hospital Patient Tower\nThe new tower is scheduled to open in fall 2026.",
+       "url": "https://example.org/alta-serena/hospital-2026-01"
+      }
+     ]
+    },
+    "ledger": {
+     "documents": []
+    }
+   }
+  },
+  {
+   "date": "2026-06-15",
+   "label": "New documents, one repeated story, one failing source",
+   "sources": {
+    "district-program": {
+     "documents": [
+      {
+       "key": "project-2231",
+       "title": "Capital program entry 2231",
+       "doc_type": "Capital program record",
+       "record": {
+        "project_no": "2231",
+        "school": "Alta Serena High School",
+        "name": "Gymnasium and Performing Arts Center",
+        "budget": 48600000
+       },
+       "claims": [],
+       "url": "https://example.org/alta-serena/project-2231",
+       "identifiers": [
+        [
+         "district-project",
+         "2231"
+        ]
+       ],
+       "project": {
+        "facility": "Alta Serena High School",
+        "address": "2400 Mesa Verde Road",
+        "area": "Alta Serena",
+        "zip": "93453",
+        "lat": 35.198,
+        "lon": -119.862,
+        "project_type": "school",
+        "owner": "Alta Serena Unified School District",
+        "title": "Gymnasium and Performing Arts Center",
+        "scope": "New two-story gymnasium, 420-seat theater and music classrooms.",
+        "valuation": 48600000,
+        "aliases": [
+         "ASHS Gym and PAC"
+        ],
+        "identifiers": [
+         [
+          "district-project",
+          "2231"
+         ]
+        ]
+       }
+      },
+      {
+       "key": "project-2304",
+       "title": "Capital program entry 2304",
+       "doc_type": "Capital program record",
+       "record": {
+        "project_no": "2304",
+        "school": "Alta Serena High School",
+        "name": "Gymnasium HVAC Modernization",
+        "budget": 3100000
+       },
+       "claims": [],
+       "url": "https://example.org/alta-serena/project-2304",
+       "identifiers": [
+        [
+         "district-project",
+         "2304"
+        ]
+       ],
+       "project": {
+        "facility": "Alta Serena High School",
+        "address": "2400 Mesa Verde Road",
+        "area": "Alta Serena",
+        "zip": "93453",
+        "lat": 35.198,
+        "lon": -119.862,
+        "project_type": "school",
+        "owner": "Alta Serena Unified School District",
+        "title": "Gymnasium HVAC Modernization",
+        "scope": "Replace air handlers and controls in the existing 1974 gymnasium.",
+        "valuation": 3100000,
+        "aliases": [
+         "Old Gym HVAC"
+        ],
+        "identifiers": [
+         [
+          "district-project",
+          "2304"
+         ]
+        ]
+       }
+      },
+      {
+       "key": "project-2317",
+       "title": "Capital program entry 2317",
+       "doc_type": "Capital program record",
+       "record": {
+        "project_no": "2317",
+        "school": "Alta Serena Middle School",
+        "name": "Gymnasium",
+        "budget": 14200000
+       },
+       "claims": [],
+       "url": "https://example.org/alta-serena/project-2317",
+       "identifiers": [
+        [
+         "district-project",
+         "2317"
+        ]
+       ],
+       "project": {
+        "facility": "Alta Serena Middle School",
+        "address": "815 Olive Street",
+        "area": "Alta Serena",
+        "zip": "93453",
+        "lat": 35.2125,
+        "lon": -119.839,
+        "project_type": "school",
+        "owner": "Alta Serena Unified School District",
+        "title": "Gymnasium",
+        "scope": "New single-story gymnasium with locker rooms.",
+        "valuation": 14200000,
+        "aliases": [],
+        "identifiers": [
+         [
+          "district-project",
+          "2317"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    "state-records": {
+     "documents": [
+      {
+       "key": "state-2231",
+       "title": "State record, project 2231",
+       "doc_type": "State construction record",
+       "record": {
+        "project_no": "2231",
+        "plans_approved": "2024-09-20",
+        "first_structural_inspection": "2025-02-10",
+        "foundation_accepted": "2025-04-22"
+       },
+       "claims": [
+        {
+         "milestone": "plans_approved",
+         "modality": "actual",
+         "date": "2024-09-20",
+         "quote": "\"plans_approved\": \"2024-09-20\""
+        },
+        {
+         "milestone": "construction_started",
+         "modality": "actual",
+         "date": "2025-02-10",
+         "quote": "\"first_structural_inspection\": \"2025-02-10\"",
+         "date_kind": "by",
+         "detail": "First structural inspection"
+        },
+        {
+         "milestone": "foundation_inspected",
+         "modality": "actual",
+         "date": "2025-04-22",
+         "quote": "\"foundation_accepted\": \"2025-04-22\""
+        }
+       ],
+       "url": "https://example.org/alta-serena/state-2231",
+       "identifiers": [
+        [
+         "district-project",
+         "2231"
+        ]
+       ]
+      },
+      {
+       "key": "state-2317",
+       "title": "State record, project 2317",
+       "doc_type": "State construction record",
+       "record": {
+        "project_no": "2317",
+        "plans_approved": "2025-11-14"
+       },
+       "claims": [
+        {
+         "milestone": "plans_approved",
+         "modality": "actual",
+         "date": "2025-11-14",
+         "quote": "\"plans_approved\": \"2025-11-14\""
+        }
+       ],
+       "url": "https://example.org/alta-serena/state-2317",
+       "identifiers": [
+        [
+         "district-project",
+         "2317"
+        ]
+       ]
+      },
+      {
+       "key": "state-h-2023-041",
+       "title": "State record, permit H-2023-041",
+       "doc_type": "State construction record",
+       "record": {
+        "permit": "H-2023-041",
+        "address": "1100 Hospital Way",
+        "issued": "2023-05-08",
+        "first_structural_inspection": "2023-08-15",
+        "final_inspection": "2026-06-02",
+        "certificate_of_occupancy": "2026-06-09"
+       },
+       "claims": [
+        {
+         "milestone": "permit_issued",
+         "modality": "actual",
+         "date": "2023-05-08",
+         "quote": "\"issued\": \"2023-05-08\"",
+         "qualifier": "H-2023-041"
+        },
+        {
+         "milestone": "construction_started",
+         "modality": "actual",
+         "date": "2023-08-15",
+         "quote": "\"first_structural_inspection\": \"2023-08-15\"",
+         "date_kind": "by",
+         "qualifier": "H-2023-041"
+        },
+        {
+         "milestone": "final_inspection",
+         "modality": "actual",
+         "date": "2026-06-02",
+         "quote": "\"final_inspection\": \"2026-06-02\"",
+         "qualifier": "H-2023-041"
+        },
+        {
+         "milestone": "occupancy",
+         "modality": "actual",
+         "date": "2026-06-09",
+         "quote": "\"certificate_of_occupancy\": \"2026-06-09\"",
+         "qualifier": "H-2023-041"
+        }
+       ],
+       "url": "https://example.org/alta-serena/state-h-2023-041",
+       "identifiers": [
+        [
+         "state-permit",
+         "H-2023-041"
+        ]
+       ],
+       "participants": [
+        [
+         "General contractor",
+         "Tamarack Health Builders"
+        ]
+       ],
+       "project": {
+        "title": "Patient Tower",
+        "facility": "Alta Serena Community Hospital",
+        "address": "1100 Hospital Way",
+        "area": "Alta Serena",
+        "zip": "93453",
+        "lat": 35.204,
+        "lon": -119.823,
+        "project_type": "health",
+        "owner": "Alta Serena Health District",
+        "scope": "New five-story patient tower with 96 beds and an emergency department.",
+        "valuation": 212000000,
+        "identifiers": [
+         [
+          "state-permit",
+          "H-2023-041"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    "city-permits": {
+     "error": "HTTP 503"
+    },
+    "district-board": {
+     "documents": [
+      {
+       "key": "board-2024-06-11",
+       "title": "Board minutes, June 11, 2024",
+       "doc_type": "Board minutes",
+       "published": "2024-06-11",
+       "text": "Item 9.1: Alta Serena High School Gymnasium and Performing Arts Center (Project No. 2231)\nThe Board approved the project on June 11, 2024. Construction is expected to be completed in August 2026.",
+       "url": "https://example.org/alta-serena/board-2024-06-11"
+      },
+      {
+       "key": "board-2024-11-19",
+       "title": "Board minutes, November 19, 2024",
+       "doc_type": "Board minutes",
+       "published": "2024-11-19",
+       "text": "Item 7.3: Alta Serena High School Gymnasium and Performing Arts Center (Project No. 2231)\nOn November 19, 2024 the Board awarded the construction contract no. C-2024-118 to Hallmark Ridge Builders for $48.6 million.\nItem 7.4: Alta Serena High School Gymnasium HVAC Modernization (Project No. 2304)\nThe Board approved the project on November 19, 2024. If grant funds are received, construction would begin in June 2025.",
+       "url": "https://example.org/alta-serena/board-2024-11-19"
+      },
+      {
+       "key": "board-2025-12-09",
+       "title": "Board minutes, December 9, 2025",
+       "doc_type": "Board minutes",
+       "published": "2025-12-09",
+       "text": "Item 6.2: Alta Serena Middle School Gymnasium (Project No. 2317)\nThe Board approved the project on December 9, 2025. Construction is scheduled to begin in February 2026.",
+       "url": "https://example.org/alta-serena/board-2025-12-09"
+      },
+      {
+       "key": "board-2026-06-09",
+       "title": "Facilities presentation to the Board",
+       "doc_type": "Board presentation",
+       "published": "2026-06-09",
+       "text": "Item 5.1: Alta Serena High School Gymnasium and Performing Arts Center (Project No. 2231)\nProgress photos taken on June 5, 2026 were shown to the Board. Construction is now expected to be completed in fall 2027.",
+       "url": "https://example.org/alta-serena/board-2026-06-09",
+       "photo_url": "/static/demo/enclosure.svg"
+      }
+     ]
+    },
+    "district-news": {
+     "documents": [
+      {
+       "key": "news-2025-10-03",
+       "title": "Steel tops out at the new gym and performing arts center",
+       "doc_type": "District news",
+       "published": "2025-10-03",
+       "text": "Project: Alta Serena High School Gymnasium and Performing Arts Center\nThe steel frame was topped out on October 3, 2025, in front of students and staff. No occupancy date has been set.",
+       "url": "https://example.org/alta-serena/news-2025-10-03",
+       "photo_url": "/static/demo/steel-frame.svg"
+      },
+      {
+       "key": "news-2026-05",
+       "title": "Spring newsletter",
+       "doc_type": "District news",
+       "published": "2026-05-15",
+       "text": "Project: Alta Serena High School Gymnasium and Performing Arts Center\nThe building's steel frame topped out in October 2025 and roofing is next.",
+       "url": "https://example.org/alta-serena/news-2026-05"
+      }
+     ]
+    },
+    "hospital-news": {
+     "documents": [
+      {
+       "key": "hospital-2026-01",
+       "title": "Tower update, January 2026",
+       "doc_type": "Owner newsletter",
+       "published": "2026-01-20",
+       "text": "Project: Alta Serena Community Hospital Patient Tower\nThe new tower is scheduled to open in fall 2026.",
+       "url": "https://example.org/alta-serena/hospital-2026-01"
+      }
+     ]
+    },
+    "ledger": {
+     "documents": [
+      {
+       "key": "ledger-2026-06-12",
+       "title": "Arts center open, says parent group",
+       "doc_type": "News article",
+       "published": "2026-06-12",
+       "text": "The Alta Serena High School Gymnasium and Performing Arts Center opened to the public on June 11, 2026.",
+       "url": "https://example.org/alta-serena/ledger-2026-06-12",
+       "about": "Alta Serena High School Gymnasium and Performing Arts Center"
+      },
+      {
+       "key": "ledger-2026-06-10",
+       "title": "Work starts at high school gym",
+       "doc_type": "News article",
+       "published": "2026-06-10",
+       "text": "Construction began on June 8, 2026 at the Alta Serena High School gymnasium.",
+       "url": "https://example.org/alta-serena/ledger-2026-06-10",
+       "about": "Alta Serena High School gymnasium"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-09-14",
+   "label": "Late start confirmed, hospital tower opens",
+   "sources": {
+    "district-program": {
+     "documents": [
+      {
+       "key": "project-2231",
+       "title": "Capital program entry 2231",
+       "doc_type": "Capital program record",
+       "record": {
+        "project_no": "2231",
+        "school": "Alta Serena High School",
+        "name": "Gymnasium and Performing Arts Center",
+        "budget": 48600000
+       },
+       "claims": [],
+       "url": "https://example.org/alta-serena/project-2231",
+       "identifiers": [
+        [
+         "district-project",
+         "2231"
+        ]
+       ],
+       "project": {
+        "facility": "Alta Serena High School",
+        "address": "2400 Mesa Verde Road",
+        "area": "Alta Serena",
+        "zip": "93453",
+        "lat": 35.198,
+        "lon": -119.862,
+        "project_type": "school",
+        "owner": "Alta Serena Unified School District",
+        "title": "Gymnasium and Performing Arts Center",
+        "scope": "New two-story gymnasium, 420-seat theater and music classrooms.",
+        "valuation": 48600000,
+        "aliases": [
+         "ASHS Gym and PAC"
+        ],
+        "identifiers": [
+         [
+          "district-project",
+          "2231"
+         ]
+        ]
+       }
+      },
+      {
+       "key": "project-2304",
+       "title": "Capital program entry 2304",
+       "doc_type": "Capital program record",
+       "record": {
+        "project_no": "2304",
+        "school": "Alta Serena High School",
+        "name": "Gymnasium HVAC Modernization",
+        "budget": 3100000
+       },
+       "claims": [],
+       "url": "https://example.org/alta-serena/project-2304",
+       "identifiers": [
+        [
+         "district-project",
+         "2304"
+        ]
+       ],
+       "project": {
+        "facility": "Alta Serena High School",
+        "address": "2400 Mesa Verde Road",
+        "area": "Alta Serena",
+        "zip": "93453",
+        "lat": 35.198,
+        "lon": -119.862,
+        "project_type": "school",
+        "owner": "Alta Serena Unified School District",
+        "title": "Gymnasium HVAC Modernization",
+        "scope": "Replace air handlers and controls in the existing 1974 gymnasium.",
+        "valuation": 3100000,
+        "aliases": [
+         "Old Gym HVAC"
+        ],
+        "identifiers": [
+         [
+          "district-project",
+          "2304"
+         ]
+        ]
+       }
+      },
+      {
+       "key": "project-2317",
+       "title": "Capital program entry 2317",
+       "doc_type": "Capital program record",
+       "record": {
+        "project_no": "2317",
+        "school": "Alta Serena Middle School",
+        "name": "Gymnasium",
+        "budget": 14200000
+       },
+       "claims": [],
+       "url": "https://example.org/alta-serena/project-2317",
+       "identifiers": [
+        [
+         "district-project",
+         "2317"
+        ]
+       ],
+       "project": {
+        "facility": "Alta Serena Middle School",
+        "address": "815 Olive Street",
+        "area": "Alta Serena",
+        "zip": "93453",
+        "lat": 35.2125,
+        "lon": -119.839,
+        "project_type": "school",
+        "owner": "Alta Serena Unified School District",
+        "title": "Gymnasium",
+        "scope": "New single-story gymnasium with locker rooms.",
+        "valuation": 14200000,
+        "aliases": [],
+        "identifiers": [
+         [
+          "district-project",
+          "2317"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    "state-records": {
+     "documents": [
+      {
+       "key": "state-2231",
+       "title": "State record, project 2231",
+       "doc_type": "State construction record",
+       "record": {
+        "project_no": "2231",
+        "plans_approved": "2024-09-20",
+        "first_structural_inspection": "2025-02-10",
+        "foundation_accepted": "2025-04-22"
+       },
+       "claims": [
+        {
+         "milestone": "plans_approved",
+         "modality": "actual",
+         "date": "2024-09-20",
+         "quote": "\"plans_approved\": \"2024-09-20\""
+        },
+        {
+         "milestone": "construction_started",
+         "modality": "actual",
+         "date": "2025-02-10",
+         "quote": "\"first_structural_inspection\": \"2025-02-10\"",
+         "date_kind": "by",
+         "detail": "First structural inspection"
+        },
+        {
+         "milestone": "foundation_inspected",
+         "modality": "actual",
+         "date": "2025-04-22",
+         "quote": "\"foundation_accepted\": \"2025-04-22\""
+        }
+       ],
+       "url": "https://example.org/alta-serena/state-2231",
+       "identifiers": [
+        [
+         "district-project",
+         "2231"
+        ]
+       ]
+      },
+      {
+       "key": "state-2317",
+       "title": "State record, project 2317",
+       "doc_type": "State construction record",
+       "record": {
+        "project_no": "2317",
+        "plans_approved": "2025-11-14",
+        "first_structural_inspection": "2026-08-27"
+       },
+       "claims": [
+        {
+         "milestone": "plans_approved",
+         "modality": "actual",
+         "date": "2025-11-14",
+         "quote": "\"plans_approved\": \"2025-11-14\""
+        },
+        {
+         "milestone": "construction_started",
+         "modality": "actual",
+         "date": "2026-08-27",
+         "quote": "\"first_structural_inspection\": \"2026-08-27\"",
+         "date_kind": "by",
+         "detail": "First structural inspection"
+        }
+       ],
+       "url": "https://example.org/alta-serena/state-2317",
+       "identifiers": [
+        [
+         "district-project",
+         "2317"
+        ]
+       ]
+      },
+      {
+       "key": "state-h-2023-041",
+       "title": "State record, permit H-2023-041",
+       "doc_type": "State construction record",
+       "record": {
+        "permit": "H-2023-041",
+        "address": "1100 Hospital Way",
+        "issued": "2023-05-08",
+        "first_structural_inspection": "2023-08-15",
+        "final_inspection": "2026-06-02",
+        "certificate_of_occupancy": "2026-06-09"
+       },
+       "claims": [
+        {
+         "milestone": "permit_issued",
+         "modality": "actual",
+         "date": "2023-05-08",
+         "quote": "\"issued\": \"2023-05-08\"",
+         "qualifier": "H-2023-041"
+        },
+        {
+         "milestone": "construction_started",
+         "modality": "actual",
+         "date": "2023-08-15",
+         "quote": "\"first_structural_inspection\": \"2023-08-15\"",
+         "date_kind": "by",
+         "qualifier": "H-2023-041"
+        },
+        {
+         "milestone": "final_inspection",
+         "modality": "actual",
+         "date": "2026-06-02",
+         "quote": "\"final_inspection\": \"2026-06-02\"",
+         "qualifier": "H-2023-041"
+        },
+        {
+         "milestone": "occupancy",
+         "modality": "actual",
+         "date": "2026-06-09",
+         "quote": "\"certificate_of_occupancy\": \"2026-06-09\"",
+         "qualifier": "H-2023-041"
+        }
+       ],
+       "url": "https://example.org/alta-serena/state-h-2023-041",
+       "identifiers": [
+        [
+         "state-permit",
+         "H-2023-041"
+        ]
+       ],
+       "participants": [
+        [
+         "General contractor",
+         "Tamarack Health Builders"
+        ]
+       ],
+       "project": {
+        "title": "Patient Tower",
+        "facility": "Alta Serena Community Hospital",
+        "address": "1100 Hospital Way",
+        "area": "Alta Serena",
+        "zip": "93453",
+        "lat": 35.204,
+        "lon": -119.823,
+        "project_type": "health",
+        "owner": "Alta Serena Health District",
+        "scope": "New five-story patient tower with 96 beds and an emergency department.",
+        "valuation": 212000000,
+        "identifiers": [
+         [
+          "state-permit",
+          "H-2023-041"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    "city-permits": {
+     "documents": [
+      {
+       "key": "permit-b-2025-0310",
+       "title": "Building permit B-2025-0310",
+       "doc_type": "Building permit",
+       "record": {
+        "permit": "B-2025-0310",
+        "address": "50 Plaza Way",
+        "issued": "2025-05-19",
+        "status": "Suspended",
+        "status_date": "2025-12-01"
+       },
+       "claims": [
+        {
+         "milestone": "permit_issued",
+         "modality": "actual",
+         "date": "2025-05-19",
+         "quote": "\"issued\": \"2025-05-19\"",
+         "qualifier": "B-2025-0310"
+        },
+        {
+         "milestone": "on_hold",
+         "modality": "actual",
+         "date": "2025-12-01",
+         "quote": "\"status_date\": \"2025-12-01\"",
+         "detail": "Permit suspended"
+        }
+       ],
+       "url": "https://example.org/alta-serena/permit-b-2025-0310",
+       "identifiers": [
+        [
+         "city-permit",
+         "B-2025-0310"
+        ]
+       ],
+       "project": {
+        "title": "Main Library Replacement",
+        "facility": "Alta Serena Main Library",
+        "address": "50 Plaza Way",
+        "area": "Alta Serena",
+        "zip": "93453",
+        "lat": 35.201,
+        "lon": -119.845,
+        "project_type": "civic",
+        "owner": "City of Alta Serena",
+        "scope": "Replace the 1961 library with a two-story building.",
+        "valuation": 31000000,
+        "identifiers": [
+         [
+          "city-permit",
+          "B-2025-0310"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    "district-board": {
+     "documents": [
+      {
+       "key": "board-2024-06-11",
+       "title": "Board minutes, June 11, 2024",
+       "doc_type": "Board minutes",
+       "published": "2024-06-11",
+       "text": "Item 9.1: Alta Serena High School Gymnasium and Performing Arts Center (Project No. 2231)\nThe Board approved the project on June 11, 2024. Construction is expected to be completed in August 2026.",
+       "url": "https://example.org/alta-serena/board-2024-06-11"
+      },
+      {
+       "key": "board-2024-11-19",
+       "title": "Board minutes, November 19, 2024",
+       "doc_type": "Board minutes",
+       "published": "2024-11-19",
+       "text": "Item 7.3: Alta Serena High School Gymnasium and Performing Arts Center (Project No. 2231)\nOn November 19, 2024 the Board awarded the construction contract no. C-2024-118 to Hallmark Ridge Builders for $48.6 million.\nItem 7.4: Alta Serena High School Gymnasium HVAC Modernization (Project No. 2304)\nThe Board approved the project on November 19, 2024. If grant funds are received, construction would begin in June 2025.",
+       "url": "https://example.org/alta-serena/board-2024-11-19"
+      },
+      {
+       "key": "board-2025-12-09",
+       "title": "Board minutes, December 9, 2025",
+       "doc_type": "Board minutes",
+       "published": "2025-12-09",
+       "text": "Item 6.2: Alta Serena Middle School Gymnasium (Project No. 2317)\nThe Board approved the project on December 9, 2025. Construction is scheduled to begin in February 2026.",
+       "url": "https://example.org/alta-serena/board-2025-12-09"
+      },
+      {
+       "key": "board-2026-06-09",
+       "title": "Facilities presentation to the Board",
+       "doc_type": "Board presentation",
+       "published": "2026-06-09",
+       "text": "Item 5.1: Alta Serena High School Gymnasium and Performing Arts Center (Project No. 2231)\nProgress photos taken on June 5, 2026 were shown to the Board. Construction is now expected to be completed in fall 2027.",
+       "url": "https://example.org/alta-serena/board-2026-06-09",
+       "photo_url": "/static/demo/enclosure.svg"
+      }
+     ]
+    },
+    "district-news": {
+     "documents": [
+      {
+       "key": "news-2025-10-03",
+       "title": "Steel tops out at the new gym and performing arts center",
+       "doc_type": "District news",
+       "published": "2025-10-03",
+       "text": "Project: Alta Serena High School Gymnasium and Performing Arts Center\nThe steel frame was topped out on October 3, 2025, in front of students and staff. No occupancy date has been set.",
+       "url": "https://example.org/alta-serena/news-2025-10-03",
+       "photo_url": "/static/demo/steel-frame.svg"
+      },
+      {
+       "key": "news-2026-05",
+       "title": "Spring newsletter",
+       "doc_type": "District news",
+       "published": "2026-05-15",
+       "text": "Project: Alta Serena High School Gymnasium and Performing Arts Center\nThe building's steel frame topped out in October 2025 and roofing is next.",
+       "url": "https://example.org/alta-serena/news-2026-05"
+      }
+     ]
+    },
+    "hospital-news": {
+     "documents": [
+      {
+       "key": "hospital-2026-01",
+       "title": "Tower update, January 2026",
+       "doc_type": "Owner newsletter",
+       "published": "2026-01-20",
+       "text": "Project: Alta Serena Community Hospital Patient Tower\nThe new tower is scheduled to open in fall 2026.",
+       "url": "https://example.org/alta-serena/hospital-2026-01"
+      },
+      {
+       "key": "hospital-2026-09",
+       "title": "Patient tower opens",
+       "doc_type": "Owner news release",
+       "published": "2026-09-01",
+       "text": "Project: Alta Serena Community Hospital Patient Tower\nThe tower opened to patients on September 1, 2026.",
+       "url": "https://example.org/alta-serena/hospital-2026-09"
+      }
+     ]
+    },
+    "ledger": {
+     "documents": [
+      {
+       "key": "ledger-2026-06-12",
+       "title": "Arts center open, says parent group",
+       "doc_type": "News article",
+       "published": "2026-06-12",
+       "text": "The Alta Serena High School Gymnasium and Performing Arts Center opened to the public on June 11, 2026.",
+       "url": "https://example.org/alta-serena/ledger-2026-06-12",
+       "about": "Alta Serena High School Gymnasium and Performing Arts Center"
+      },
+      {
+       "key": "ledger-2026-06-10",
+       "title": "Work starts at high school gym",
+       "doc_type": "News article",
+       "published": "2026-06-10",
+       "text": "Construction began on June 8, 2026 at the Alta Serena High School gymnasium.",
+       "url": "https://example.org/alta-serena/ledger-2026-06-10",
+       "about": "Alta Serena High School gymnasium"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}
